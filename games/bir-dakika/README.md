@@ -12,7 +12,7 @@
 
 ## Links
 
-[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.birdakika) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.birdakika) · [Website](https://torgiogames.github.io/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/bir-dakika-promo-en.mp4)
+[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.birdakika) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.birdakika) · [Website](https://torgiogames.github.io/birdakika/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/bir-dakika-promo-en.mp4)
 
 [Privacy](https://torgiogames.github.io/birdakika/privacy.html) · [Support](https://torgiogames.github.io/birdakika/support.html)
 

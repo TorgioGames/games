@@ -78,7 +78,7 @@ Offline block puzzle: clear rows and build tiny models. Cozy, endless, no lives.
 
 Offline detective mystery with a time loop. Rewind a minute, solve the day.
 
-[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.birdakika) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.birdakika) · [Website](https://torgiogames.github.io/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/bir-dakika-promo-en.mp4) · [Screens & details](games/bir-dakika/README.md)
+[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.birdakika) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.birdakika) · [Website](https://torgiogames.github.io/birdakika/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/bir-dakika-promo-en.mp4) · [Screens & details](games/bir-dakika/README.md)
 
 ### <img src="games/wobblets/icon.png" width="44" align="center"> Wobblets: Color Jam Puzzle
 
@@ -86,7 +86,7 @@ Offline detective mystery with a time loop. Rewind a minute, solve the day.
 
 Cute jelly color jam puzzle: drag friends to their gates, merge, beat the clock!
 
-[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Website](https://torgiogames.github.io/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-en.mp4) · [Screens & details](games/wobblets/README.md)
+[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Website](https://torgiogames.github.io/wobblets/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-en.mp4) · [Screens & details](games/wobblets/README.md)
 
 ## Join the test
 

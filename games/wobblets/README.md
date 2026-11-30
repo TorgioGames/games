@@ -12,7 +12,7 @@
 
 ## Links
 
-[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Website](https://torgiogames.github.io/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-en.mp4)
+[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Website](https://torgiogames.github.io/wobblets/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-en.mp4)
 
 [Privacy](https://torgiogames.github.io/wobblets/privacy.html) · [Support](https://torgiogames.github.io/wobblets/support.html)
 

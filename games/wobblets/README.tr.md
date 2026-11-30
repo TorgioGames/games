@@ -12,7 +12,7 @@
 
 ## Bağlantılar
 
-[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Test kullanıcısı ol](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Web sitesi](https://torgiogames.github.io/) · [Tanıtım videosu](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-tr.mp4)
+[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Test kullanıcısı ol](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Web sitesi](https://torgiogames.github.io/wobblets/) · [Tanıtım videosu](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-tr.mp4)
 
 [Gizlilik](https://torgiogames.github.io/wobblets/privacy.html) · [Destek](https://torgiogames.github.io/wobblets/support.html)
 

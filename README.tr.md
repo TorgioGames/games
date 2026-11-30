@@ -78,7 +78,7 @@ Rahatlatıcı gizli nesne boyama oyunu: damlaları bul, 20 şehri internetsiz bo
 
 İnternetsiz zaman döngülü gizem: dakikayı geri sar, son günü çöz.
 
-[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.birdakika) · [Test kullanıcısı ol](https://play.google.com/apps/testing/com.torgiogames.birdakika) · [Web sitesi](https://torgiogames.github.io/) · [Tanıtım videosu](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/bir-dakika-promo-tr.mp4) · [Ekranlar ve ayrıntılar](games/bir-dakika/README.tr.md)
+[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.birdakika) · [Test kullanıcısı ol](https://play.google.com/apps/testing/com.torgiogames.birdakika) · [Web sitesi](https://torgiogames.github.io/birdakika/) · [Tanıtım videosu](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/bir-dakika-promo-tr.mp4) · [Ekranlar ve ayrıntılar](games/bir-dakika/README.tr.md)
 
 ### <img src="games/wobblets/icon.png" width="44" align="center"> Wobblets: Jöle Renk Bulmaca
 
@@ -86,7 +86,7 @@ Rahatlatıcı gizli nesne boyama oyunu: damlaları bul, 20 şehri internetsiz bo
 
 Sevimli jöle renk bulmaca oyunu: dostları kapıya sürükle, birleştir, süreyi yen!
 
-[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Test kullanıcısı ol](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Web sitesi](https://torgiogames.github.io/) · [Tanıtım videosu](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-tr.mp4) · [Ekranlar ve ayrıntılar](games/wobblets/README.tr.md)
+[Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Test kullanıcısı ol](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Web sitesi](https://torgiogames.github.io/wobblets/) · [Tanıtım videosu](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-tr.mp4) · [Ekranlar ve ayrıntılar](games/wobblets/README.tr.md)
 
 ## Teste katıl
 
