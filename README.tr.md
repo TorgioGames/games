@@ -88,6 +88,16 @@ Sevimli jöle renk bulmaca oyunu: dostları kapıya sürükle, birleştir, süre
 
 [Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Test kullanıcısı ol](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Web sitesi](https://torgiogames.github.io/wobblets/) · [Tanıtım videosu](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-tr.mp4) · [Ekranlar ve ayrıntılar](games/wobblets/README.tr.md)
 
+## Uygulamalar
+
+### <img src="apps/citypulse/icon.png" width="44" align="center"> CityPulse: Canlı Müzik Sahnesi
+
+<a href="apps/citypulse/README.tr.md"><img src="apps/citypulse/feature-tr.jpg" width="640" alt="CityPulse: Canlı Müzik Sahnesi"></a>
+
+Bu akşam yakınında kim çalıyor? Mekânlar, sanatçılar ve dinleyiciler tek haritada. Geliştiriliyor; her kullanıcı tipinin ekranları: sanatçı, mekân, dinleyici, kurum.
+
+[Ekranlar ve ayrıntılar](apps/citypulse/README.tr.md)
+
 ## Teste katıl
 
 Google, her yeni oyunun çıkmadan önce en az 12 kişi tarafından 14 gün test edilmesini istiyor. Yardım etmek istersen:

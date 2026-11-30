@@ -88,6 +88,16 @@ Cute jelly color jam puzzle: drag friends to their gates, merge, beat the clock!
 
 [Google Play](https://play.google.com/store/apps/details?id=com.torgiogames.wobblets) · [Become a tester](https://play.google.com/apps/testing/com.torgiogames.wobblets) · [Website](https://torgiogames.github.io/wobblets/) · [Promo video](https://github.com/TorgioGames/games/releases/download/videos-2026-11-30/wobblets-promo-en.mp4) · [Screens & details](games/wobblets/README.md)
 
+## Apps
+
+### <img src="apps/citypulse/icon.png" width="44" align="center"> CityPulse: Live Music Gigs
+
+<a href="apps/citypulse/README.md"><img src="apps/citypulse/feature-en.jpg" width="640" alt="CityPulse: Live Music Gigs"></a>
+
+Who is playing near you tonight? Venues, artists and listeners on one map. In development; screens for every user type: artist, venue, listener, institution.
+
+[Screens & details](apps/citypulse/README.md)
+
 ## Join the test
 
 Google asks every new game to be tested by at least 12 people for 14 days before launch. You can help:
